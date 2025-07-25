@@ -1,27 +1,28 @@
-# 📘 ShabdKosh++
+📘 ShabdKosh++
+ShabdKosh++ is a fast, offline, and powerful console-based vocabulary manager built with C++. Designed for anyone looking to enhance their English vocabulary, this tool helps you systematically manage, review, and test words for consistent learning.
 
-A simple yet powerful **console-based vocabulary manager** built in C++. Designed for aspirants preparing for competitive exams like SSC, IBPS, SBI, AAI, etc., this app helps manage, learn, and revise English words with their meanings. It's fast, offline, and personal!
+Whether you're a student, language enthusiast, or preparing for interviews, ShabdKosh++ keeps your word learning journey structured and effective.
 
----
+🔧 Features
+✅ Show unread words in batches of 5
 
-## 🔧 Features
+✅ Add new words manually via the terminal
 
-- ✅ Show next unread words in batches
-- ✅ Add new words manually
-- ✅ Import bulk words from a CSV file
-- ✅ Mark words as *important*
-- ✅ Track stats (Read, Unread, Total)
-- ✅ Reset progress to restart revision
-- ✅ Basic quiz mode to test yourself
-- ✅ Clean, minimal terminal UI (emoji-free)
-- ✅ Auto-save all changes to the CSV file
+✅ Import bulk vocabulary from a .csv file
 
----
+✅ Mark important words for extra attention (* prefix)
 
-## 📁 CSV Format
+✅ Track your progress (Read / Unread / Total words)
 
-Ensure your `words.csv` file follows this format:
+✅ Reset reading progress at any time
 
-## 📁 Output:
-g++ main.cpp -o shabdkosh
-./shabdkosh
+✅ Built-in basic quiz mode to reinforce learning
+
+✅ Auto-saves all changes to the CSV file
+
+✅ Clean, minimal terminal UI (emoji-free and clutter-free)
+
+⚙️ How to Compile and Run
+
+1)g++ main.cpp -o shabdkosh
+2)./shabdkosh
